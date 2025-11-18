@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mirza Noman - Aspiring QA Professional</title>
+    <!-- Google Fonts (Poppins & Inter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN --><script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for Icons --><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'], // Body font
+                        display: ['Poppins', 'sans-serif'], // Heading font
+                    },
+                    colors: {
+                        primary: '#3B82F6', // Blue shade
+                        secondary: '#10B981', // Green shade
+                        darkbg: '#1F2937', // Darker gray
+                        lightbg: '#374151', // Lighter gray
+                        textlight: '#D1D5DB', // Light gray text
+                        textdark: '#E5E7EB', // Lighter text
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-darkbg text-textdark font-sans">
+
+    <!-- Header / Navigation --><nav class="bg-lightbg p-4 fixed w-full z-10 shadow-lg">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-white font-display">Mirza Noman</h1>
+            <div class="space-x-4">
+                <a href="#about" class="text-textlight hover:text-white px-3 py-2 rounded-md transition duration-300">Home</a>
+                <a href="#about-me" class="text-textlight hover:text-white px-3 py-2 rounded-md transition duration-300">About Me</a>
+                <a href="#education" class="text-textlight hover:text-white px-3 py-2 rounded-md transition duration-300">Education</a>
+                <a href="#skills" class="text-textlight hover:text-white px-3 py-2 rounded-md transition duration-300">Skills</a>
+                <a href="#certifications" class="text-textlight hover:text-white px-3 py-2 rounded-md transition duration-300">Certifications</a>
+                <a href="#projects" class="text-textlight hover:text-white px-3 py-2 rounded-md transition duration-300">Projects</a>
+                <a href="#internship" class="text-textlight hover:text-white px-3 py-2 rounded-md transition duration-300">Internship</a>
+                <a href="#contact" class="text-textlight hover:text-white px-3 py-2 rounded-md transition duration-300">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content --><div class="container mx-auto px-4 pt-24">
+
+        <!-- Hero / About Section --><section id="about" class="text-center py-16 flex flex-col md:flex-row items-center justify-center gap-12 bg-lightbg rounded-lg shadow-xl mb-16 p-8">
+            <img 
+  src="https://i.postimg.cc/wxRskJN4/Whats-App-Image-2025-11-18-at-09-13-54-6bd43dc9.jpg" 
+  alt="Mirza Noman Profile Picture" 
+  class="rounded-full w-48 h-48 md:w-64 md:h-64 object-cover border-4 border-primary shadow-lg ring-4 ring-primary ring-opacity-50"
+/>
+
+            <div class="md:text-left md:w-2/3">
+                <h2 class="text-4xl md:text-6xl font-extrabold text-white mb-4 font-display">Mirza Noman</h2>
+                <p class="text-xl md:text-3xl text-secondary font-semibold mb-6">BSCS Student | Aspiring Quality Assurance Professional</p>
+                <!-- Removed paragraph from here -->
+            </div>
+        </section>
+
+        <!-- New About Me Section -->
+        <section id="about-me" class="py-16 bg-lightbg rounded-lg shadow-xl my-16 p-8">
+            <h2 class="text-3xl font-bold text-center text-white mb-12 font-display">About Me</h2>
+            <p class="text-lg text-textlight leading-relaxed max-w-4xl mx-auto text-center">
+                A dedicated 3rd-semester BSCS student at GC University Faisalabad (DPS affiliated), I am passionately focused on building a career in Quality Assurance. My academic journey is geared towards understanding robust software testing methodologies, ensuring product reliability, and contributing to high-quality software solutions. I possess a keen eye for detail, strong problem-solving skills, and am eager to apply my learning in a professional environment.
+            </p>
+        </section>
+
+        <!-- Education Section --><section id="education" class="py-16 bg-lightbg rounded-lg shadow-xl my-16 p-8">
+            <h2 class="text-3xl font-bold text-center text-white mb-12 font-display">Education</h2>
+            <div class="flex flex-wrap justify-center gap-8 px-4">
+                
+                <!-- BSCS Card --><div class="bg-darkbg p-6 rounded-lg shadow-lg w-full md:w-1/3 transition-transform transform hover:scale-105 hover:shadow-2xl border border-gray-700">
+                    <h3 class="text-xl font-semibold text-primary mb-2 font-display">Bachelor of Science in Computer Science (BSCS)</h3>
+                    <p class="text-textlight">DPS affiliated with GC University Faisalabad</p>
+                    <p class="text-gray-400">Current Standing: 3rd Semester</p>
+                    <p class="text-gray-400 mt-2">Relevant coursework includes fundamentals of programming, data structures, database management, and introduction to software engineering principles.</p>
+                </div>
+                
+                <!-- Intermediate Card --><div class="bg-darkbg p-6 rounded-lg shadow-lg w-full md:w-1/3 transition-transform transform hover:scale-105 hover:shadow-2xl border border-gray-700">
+                    <h3 class="text-xl font-semibold text-primary mb-2 font-display">Intermediate (FSc Pre-Engineering)</h3>
+                    <p class="text-textlight">KIPS College, Jail Road Campus</p>
+                    <p class="text-gray-400">Graduation Year: 2024</p>
+                    <p class="text-gray-400 mt-2">Strong foundation in logical reasoning, analytical skills, and scientific principles.</p>
+                </div>
+                
+                <!-- Matric Card --><div class="bg-darkbg p-6 rounded-lg shadow-lg w-full md:w-1/3 transition-transform transform hover:scale-105 hover:shadow-2xl border border-gray-700">
+                    <h3 class="text-xl font-semibold text-primary mb-2 font-display">Matriculation</h3>
+                    <p class="text-textlight">Board of Intermediate and Secondary Education (BISE) Faisalabad</p>
+                    <p class="text-gray-400">Graduation Year: 2022</p>
+                    <p class="text-gray-400 mt-2">Achieved strong academic performance in core subjects, laying the groundwork for higher education.</p>
+                </div>
+                
+            </div>
+        </section>
+
+        <!-- Skills Section --><section id="skills" class="py-16">
+            <h2 class="text-3xl font-bold text-center text-white mb-12 font-display">Key Skills</h2>
+            <p class="text-center text-textlight mb-8 max-w-3xl mx-auto text-lg">
+                A collection of my technical and professional abilities developed through my academic studies and self-learning.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <span class="bg-primary text-white px-5 py-2 rounded-full font-medium shadow-md transition duration-300 hover:bg-primary-dark">Software Testing</span>
+                <span class="bg-primary text-white px-5 py-2 rounded-full font-medium shadow-md transition duration-300 hover:bg-primary-dark">Software Quality Assurance</span>
+                <span class="bg-primary text-white px-5 py-2 rounded-full font-medium shadow-md transition duration-300 hover:bg-primary-dark">Test Methodologies</span>
+                <span class="bg-primary text-white px-5 py-2 rounded-full font-medium shadow-md transition duration-300 hover:bg-primary-dark">Test Writing</span>
+                <span class="bg-primary text-white px-5 py-2 rounded-full font-medium shadow-md transition duration-300 hover:bg-primary-dark">Test Procedures</span>
+                <span class="bg-primary text-white px-5 py-2 rounded-full font-medium shadow-md transition duration-300 hover:bg-primary-dark">Software Development</span>
+                <span class="bg-primary text-white px-5 py-2 rounded-full font-medium shadow-md transition duration-300 hover:bg-primary-dark">Web Development</span>
+                <span class="bg-primary text-white px-5 py-2 rounded-full font-medium shadow-md transition duration-300 hover:bg-primary-dark">HTML</span>
+                <span class="bg-primary text-white px-5 py-2 rounded-full font-medium shadow-md transition duration-300 hover:bg-primary-dark">Computer Science</span>
+                <span class="bg-primary text-white px-5 py-2 rounded-full font-medium shadow-md transition duration-300 hover:bg-primary-dark">Analytical Skills</span>
+                <span class="bg-primary text-white px-5 py-2 rounded-full font-medium shadow-md transition duration-300 hover:bg-primary-dark">Problem Solving</span>
+                <span class="bg-primary text-white px-5 py-2 rounded-full font-medium shadow-md transition duration-300 hover:bg-primary-dark">Communication</span>
+                <span class="bg-primary text-white px-5 py-2 rounded-full font-medium shadow-md transition duration-300 hover:bg-primary-dark">Report Writing</span>
+                <span class="bg-primary text-white px-5 py-2 rounded-full font-medium shadow-md transition duration-300 hover:bg-primary-dark">Strategic Planning</span>
+                <span class="bg-primary text-white px-5 py-2 rounded-full font-medium shadow-md transition duration-300 hover:bg-primary-dark">English Interpreting</span>
+                <span class="bg-primary text-white px-5 py-2 rounded-full font-medium shadow-md transition duration-300 hover:bg-primary-dark">Urdu</span>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="py-16">
+            <h2 class="text-3xl font-bold text-center text-white mb-12 font-display">Certifications</h2>
+            <p class="text-center text-textlight mb-8 max-w-3xl mx-auto text-lg">
+                I am committed to continuous learning and professional development. Here are some of the certifications I have acquired.
+            </p>
+            <div class="flex flex-wrap justify-center gap-8 px-4">
+                
+                <!-- Cert 1: Simplilearn -->
+                <div class="bg-darkbg p-6 rounded-lg shadow-lg w-full md:w-1/3 transition-transform transform hover:scale-105 hover:shadow-2xl border border-gray-700">
+                    <h3 class="text-xl font-semibold text-primary mb-2 font-display">Data Structures and Algorithms</h3>
+                    <p class="text-textlight">Issued by: Simplilearn</p>
+                    <a href="https://www.simplilearn.com/" target="_blank" rel="noopener noreferrer" class="text-secondary hover:text-green-400 mt-4 inline-block">
+                        View Provider <i class="fas fa-external-link-alt ml-1"></i>
+                    </a>
+                </div>
+
+                <!-- Cert 2: ISTQB -->
+                <div class="bg-darkbg p-6 rounded-lg shadow-lg w-full md:w-1/3 transition-transform transform hover:scale-105 hover:shadow-2xl border border-gray-700">
+                    <h3 class="text-xl font-semibold text-primary mb-2 font-display">ISTQB 4.0+ Foundation Cert Prep</h3>
+                    <p class="text-textlight">Issued by: LinkedIn</p>
+                    <p class="text-gray-400">Issued: Jul 2025</p>
+                    <a href="https://www.linkedin.com/learning/" target="_blank" rel="noopener noreferrer" class="text-secondary hover:text-green-400 mt-4 inline-block">
+                        View Credential <i class="fas fa-external-link-alt ml-1"></i>
+                    </a>
+                </div>
+
+                <!-- Cert 3: Web Design -->
+                <div class="bg-darkbg p-6 rounded-lg shadow-lg w-full md:w-1/3 transition-transform transform hover:scale-105 hover:shadow-2xl border border-gray-700">
+                    <h3 class="text-xl font-semibold text-primary mb-2 font-display">Introduction to Web Design and Development</h3>
+                    <p class="text-textlight">Issued by: LinkedIn</p>
+                    <p class="text-gray-400">Issued: Jul 2025</p>
+                    <a href="https://www.linkedin.com/learning/" target="_blank" rel="noopener noreferrer" class="text-secondary hover:text-green-400 mt-4 inline-block">
+                        View Credential <i class="fas fa-external-link-alt ml-1"></i>
+                    </a>
+                </div>
+
+                <!-- Cert 4: QA Foundations -->
+                <div class="bg-darkbg p-6 rounded-lg shadow-lg w-full md:w-1/3 transition-transform transform hover:scale-105 hover:shadow-2xl border border-gray-700">
+                    <h3 class="text-xl font-semibold text-primary mb-2 font-display">Programming Foundations: Software Testing/QA</h3>
+                    <p class="text-textlight">Issued by: LinkedIn</p>
+                    <p class="text-gray-400">Issued: Jul 2025</p>
+                    <a href="https://www.linkedin.com/learning/" target="_blank" rel="noopener noreferrer" class="text-secondary hover:text-green-400 mt-4 inline-block">
+                        View Credential <i class="fas fa-external-link-alt ml-1"></i>
+                    </a>
+                </div>
+                
+                <!-- Cert 5: Test Techniques -->
+                <div class="bg-darkbg p-6 rounded-lg shadow-lg w-full md:w-1/3 transition-transform transform hover:scale-105 hover:shadow-2xl border border-gray-700">
+                    <h3 class="text-xl font-semibold text-primary mb-2 font-display">Software Testing Foundations: Test Techniques</h3>
+                    <p class="text-textlight">Issued by: LinkedIn</p>
+                    <p class="text-gray-400">Issued: Jul 2025</p>
+                    <p class="text-gray-500 text-sm mt-2 truncate" title="lb2a23dce13e7a30c42b569270a961b8ae6d02def50f0dd3a58bfbcd4762f9c">Credential ID: lb2a...f9c</p>
+                    <a href="https://www.linkedin.com/learning/" target="_blank" rel="noopener noreferrer" class="text-secondary hover:text-green-400 mt-4 inline-block">
+                        View Credential <i class="fas fa-external-link-alt ml-1"></i>
+                    </a>
+                </div>
+
+                <!-- Cert 6: C++ -->
+                <div class="bg-darkbg p-6 rounded-lg shadow-lg w-full md:w-1/3 transition-transform transform hover:scale-105 hover:shadow-2xl border border-gray-700">
+                    <h3 class="text-xl font-semibold text-primary mb-2 font-display">Introduction to C++</h3>
+                    <p class="text-textlight">Issued by: Sololearn</p>
+                    <a href="https://www.sololearn.com/" target="_blank" rel="noopener noreferrer" class="text-secondary hover:text-green-400 mt-4 inline-block">
+                        View Provider <i class="fas fa-external-link-alt ml-1"></i>
+                    </a>
+                </div>
+
+                <!-- Cert 7: AI -->
+                <div class="bg-darkbg p-6 rounded-lg shadow-lg w-full md:w-1/3 transition-transform transform hover:scale-105 hover:shadow-2xl border border-gray-700">
+                    <h3 class="text-xl font-semibold text-primary mb-2 font-display">AI for Beginners</h3>
+                    <p class="text-textlight">Issued by: HP LIFE</p>
+                    <a href="https://www.life-global.org/" target="_blank" rel="noopener noreferrer" class="text-secondary hover:text-green-400 mt-4 inline-block">
+                        View Provider <i class="fas fa-external-link-alt ml-1"></i>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- New Internship Callout Section -->
+        <section id="internship" class="py-16 bg-primary text-white rounded-lg shadow-xl my-16 p-8 text-center">
+            <h2 class="text-3xl font-bold text-center mb-6 font-display">Seeking Internship Opportunities</h2>
+            <p class="text-lg text-blue-100 leading-relaxed max-w-3xl mx-auto mb-8">
+                I am actively looking for an internship in the Quality Assurance (QA) field to apply my skills, gain practical experience, and contribute to a dynamic team.
+            </p>
+            <a href="#contact" class="bg-secondary text-white font-bold py-3 px-6 rounded-lg shadow-lg hover:bg-green-600 transition duration-300 text-lg">
+                Get In Touch
+            </a>
+        </section>
+
+        <!-- Contact Section --><section id="contact" class="py-16 bg-lightbg rounded-lg shadow-xl my-16 p-8">
+            <h2 class="text-3xl font-bold text-center text-white mb-12 font-display">Get In Touch</h2>
+            <p class="text-center text-textlight mb-8 max-w-2xl mx-auto">
+                Feel free to connect!
+            </p>
+            <div class="flex flex-col md:flex-row justify-center items-center gap-10 text-center">
+                
+                <!-- Email --><div class="flex items-center gap-4">
+                    <i class="fas fa-envelope fa-3x text-secondary"></i>
+                    <div>
+                        <h3 class="text-xl font-semibold text-white font-display">Email</h3>
+                        <a href="mailto:nomanyasir111@gmail.com" class="text-textlight hover:text-secondary text-lg transition duration-300">nomanyasir111@gmail.com</a>
+                    </div>
+                </div>
+
+                <!-- Phone --><div class="flex items-center gap-4">
+                    <i class="fas fa-phone fa-3x text-secondary"></i>
+                    <div>
+                        <h3 class="text-xl font-semibold text-white font-display">Phone</h3>
+                        <a href="tel:03287528632" class="text-textlight hover:text-secondary text-lg transition duration-300">03287528632</a>
+                    </div>
+                </div>
+                
+                <!-- LinkedIn --><div class="flex items-center gap-4">
+                    <i class="fab fa-linkedin fa-3x text-secondary"></i>
+                    <div>
+                        <h3 class="text-xl font-semibold text-white font-display">LinkedIn</h3>
+                        <a href="https://www.linkedin.com/in/noman-awais-72ab65370" target="_blank" rel="noopener noreferrer" class="text-textlight hover:text-secondary text-lg transition duration-300">Mirza Noman Awais</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer --><footer class="bg-lightbg text-center py-6 mt-16 shadow-inner">
+        <p class="text-gray-400">&copy; 2025 Mirza Noman. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
